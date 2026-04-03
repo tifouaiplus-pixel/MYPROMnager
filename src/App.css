@@ -1,0 +1,113 @@
+:root {
+  --primary: #4285F4;
+  --accent: #34A853;
+  --glass: rgba(255, 255, 255, 0.1);
+  --glass-dark: rgba(0, 0, 0, 0.6);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: url('https://w0.peakpx.com/wallpaper/450/338/HD-wallpaper-google-chrome-material-design-3d-chrome-pattern-lollipop-material-design-google-chrome-logo-multicolor-patterns-brand.jpg') no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  color: white;
+  overflow: hidden;
+}
+
+.lock-screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(15px);
+  background: var(--glass-dark);
+}
+
+.passcode-input {
+  background: var(--glass);
+  border: 2px solid var(--primary);
+  border-radius: 12px;
+  color: white;
+  padding: 15px;
+  font-size: 2rem;
+  text-align: center;
+  width: 200px;
+  margin-top: 20px;
+  letter-spacing: 5px;
+  outline: none;
+  box-shadow: 0 0 20px rgba(66, 133, 244, 0.3);
+}
+
+.main-layout {
+  display: flex;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.sidebar {
+  width: 260px;
+  background: rgba(0, 0, 0, 0.8);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  padding: 40px 0;
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  color: #888;
+  padding: 18px 30px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1.5px;
+  transition: 0.3s;
+}
+
+.nav-item.active {
+  color: white;
+  background: rgba(66, 133, 244, 0.15);
+  border-left: 4px solid var(--primary);
+}
+
+.content-area {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.stat-card {
+  background: var(--glass);
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+.action-bar {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn-pro {
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
